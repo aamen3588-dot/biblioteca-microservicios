@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Biblioteca</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Biblioteca - Microservicios</h1>
+    <p>Usuarios (3001) • Libros (3002) • Préstamos (3003)</p>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <h2>Usuarios</h2>
+      <form id="fu">
+        <input id="un" placeholder="Nombre" required />
+        <input id="uc" type="email" placeholder="Correo" required />
+        <button type="submit">Registrar</button>
+      </form>
+      <pre id="ou"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Libros</h2>
+      <form id="fl">
+        <input id="lt" placeholder="Título" required />
+        <input id="la" placeholder="Autor" required />
+        <button type="submit">Registrar</button>
+      </form>
+      <pre id="ol"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Préstamos</h2>
+      <form id="fp">
+        <input id="pu" type="number" placeholder="ID Usuario" required />
+        <input id="pl" type="number" placeholder="ID Libro" required />
+        <button type="submit">Prestar</button>
+      </form>
+      <pre id="op"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
